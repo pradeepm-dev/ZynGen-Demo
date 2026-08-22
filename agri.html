@@ -1,0 +1,3908 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ZynGen Enterprises | Agri & Natural Products</title>
+
+<style>
+
+/* =========================================================
+   RESET
+========================================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#fafcf8;
+    color:#243327;
+}
+
+button,
+input,
+textarea,
+select{
+    font-family:inherit;
+}
+
+button{
+    cursor:pointer;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    height:78px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:0 5.5%;
+
+    background:rgba(255,255,255,.96);
+
+    backdrop-filter:blur(18px);
+
+    border-bottom:1px solid #e5ebe3;
+}
+
+
+/* LOGO */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo img{
+    width:52px;
+    height:52px;
+
+    object-fit:contain;
+
+    display:block;
+}
+
+.logo-text{
+    display:flex;
+    flex-direction:column;
+    line-height:1;
+}
+
+.logo-company{
+    color:#15291c;
+
+    font-size:22px;
+
+    font-weight:900;
+
+    letter-spacing:1px;
+}
+
+.logo-company span{
+    color:#42723f;
+}
+
+.logo-sub{
+    color:#5d8961;
+
+    font-size:9px;
+
+    font-weight:bold;
+
+    letter-spacing:2px;
+
+    margin-top:5px;
+}
+
+
+/* NAVIGATION */
+
+.nav{
+    display:flex;
+    align-items:center;
+    gap:28px;
+}
+
+.nav a{
+    color:#5f6b62;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    transition:.25s;
+}
+
+.nav a:hover{
+    color:#315d35;
+}
+
+
+/* CART */
+
+.cart-button{
+    position:relative;
+
+    border:0;
+
+    padding:12px 18px;
+
+    border-radius:30px;
+
+    background:#315d35;
+
+    color:#fff;
+
+    font-size:13px;
+
+    font-weight:bold;
+
+    transition:.25s;
+}
+
+.cart-button:hover{
+    background:#244b29;
+
+    transform:translateY(-2px);
+}
+
+.cart-count{
+    position:absolute;
+
+    top:-6px;
+    right:-6px;
+
+    width:20px;
+    height:20px;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:#d78a4c;
+
+    color:#fff;
+
+    font-size:10px;
+
+    font-weight:bold;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero{
+    min-height:550px;
+
+    padding:70px 6%;
+
+    display:flex;
+    align-items:center;
+
+    background:
+        radial-gradient(
+            circle at 10% 20%,
+            rgba(111,153,91,.15),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 90% 70%,
+            rgba(226,188,116,.14),
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #f2f8ed,
+            #fffdf8
+        );
+
+    overflow:hidden;
+}
+
+.hero-inner{
+    width:100%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:1.1fr .9fr;
+
+    gap:70px;
+
+    align-items:center;
+}
+
+.hero-label{
+    display:inline-flex;
+
+    padding:9px 16px;
+
+    border-radius:30px;
+
+    background:#e4efde;
+
+    color:#52734b;
+
+    font-size:11px;
+
+    font-weight:800;
+
+    letter-spacing:1px;
+
+    margin-bottom:22px;
+}
+
+.hero h1{
+    max-width:720px;
+
+    font-size:clamp(48px,6vw,75px);
+
+    line-height:.98;
+
+    letter-spacing:-4px;
+
+    margin-bottom:25px;
+
+    color:#1d2d22;
+}
+
+.hero h1 span{
+    color:#5c8651;
+}
+
+.hero p{
+    max-width:650px;
+
+    color:#6e796f;
+
+    font-size:16px;
+
+    line-height:1.8;
+
+    margin-bottom:30px;
+}
+
+.hero-buttons{
+    display:flex;
+
+    gap:12px;
+
+    flex-wrap:wrap;
+}
+
+.primary-btn{
+    border:0;
+
+    padding:15px 23px;
+
+    border-radius:30px;
+
+    background:#315d35;
+
+    color:#fff;
+
+    font-size:13px;
+
+    font-weight:bold;
+
+    transition:.25s;
+}
+
+.primary-btn:hover{
+    transform:translateY(-3px);
+
+    box-shadow:0 15px 30px rgba(49,93,53,.2);
+}
+
+.secondary-btn{
+    padding:14px 22px;
+
+    border-radius:30px;
+
+    border:1px solid #d8e1d5;
+
+    background:#fff;
+
+    color:#41623f;
+
+    font-size:13px;
+
+    font-weight:bold;
+}
+
+
+/* =========================================================
+   HERO VISUAL
+========================================================= */
+
+.hero-visual{
+    min-height:400px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    position:relative;
+}
+
+.hero-circle{
+    width:330px;
+    height:330px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    border:1px solid #dfe8da;
+
+    box-shadow:
+        0 35px 80px rgba(67,93,60,.13);
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+}
+
+/* =========================================================
+   HERO CIRCLE
+========================================================= */
+
+.hero-circle{
+    width:330px;
+    height:330px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    border:1px solid #dfe8da;
+
+    box-shadow:
+        0 35px 80px rgba(67,93,60,.13);
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    position:relative;
+}
+
+
+/* GREEN INNER CIRCLE */
+
+.hero-circle-inner{
+    width:240px;
+    height:240px;
+
+    border-radius:50%;
+
+    background:
+        linear-gradient(
+            145deg,
+            #648f57,
+            #315d35
+        );
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:center;
+    justify-content:center;
+
+    color:#fff;
+
+    text-align:center;
+
+    overflow:hidden;
+
+    position:relative;
+}
+
+
+/* PRODUCT IMAGE */
+
+.hero-circle-inner .leaf{
+    width:75px;
+    height:75px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    margin-bottom:14px;
+
+    flex-shrink:0;
+}
+
+
+/* IMAGE INSIDE CIRCLE */
+
+.hero-circle-inner .leaf img{
+    width:75px;
+    height:75px;
+
+    object-fit:contain;
+
+    display:block;
+
+    border-radius:10px;
+}
+
+
+/* ZYNGEN TEXT */
+
+.hero-circle-inner strong{
+    display:block;
+
+    font-size:25px;
+
+    line-height:1.1;
+
+    color:#fff;
+
+    margin:0;
+}
+
+
+/* SUB TEXT */
+
+.hero-circle-inner span{
+    display:block;
+
+    font-size:11px;
+
+    line-height:1.3;
+
+    opacity:.85;
+
+    margin-top:7px;
+
+    color:#fff;
+}
+
+/* FLOATING CARDS */
+
+.floating{
+    position:absolute;
+
+    padding:15px 18px;
+
+    background:#fff;
+
+    border:1px solid #e1e8de;
+
+    border-radius:18px;
+
+    box-shadow:
+        0 18px 40px rgba(49,76,50,.1);
+}
+
+.floating strong{
+    display:block;
+
+    font-size:14px;
+
+    margin-bottom:4px;
+}
+
+.floating span{
+    color:#7b857d;
+
+    font-size:10px;
+}
+
+.float-one{
+    top:30px;
+    right:5px;
+}
+
+.float-two{
+    bottom:30px;
+    left:0;
+}
+
+.float-three{
+    bottom:0;
+    right:25px;
+}
+
+
+/* =========================================================
+   CATEGORY BAR
+========================================================= */
+
+.category-bar{
+    background:#fff;
+
+    border-top:1px solid #e7ece5;
+
+    border-bottom:1px solid #e7ece5;
+
+    padding:22px 6%;
+}
+
+.category-inner{
+    max-width:1200px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:12px;
+
+    flex-wrap:wrap;
+}
+
+.category-btn{
+    border:1px solid #dfe7dc;
+
+    background:#f8faf6;
+
+    color:#526552;
+
+    padding:10px 17px;
+
+    border-radius:30px;
+
+    font-size:12px;
+
+    font-weight:600;
+
+    transition:.2s;
+}
+
+.category-btn:hover,
+.category-btn.active{
+    background:#315d35;
+
+    color:#fff;
+
+    border-color:#315d35;
+}
+
+
+/* =========================================================
+   PRODUCTS
+========================================================= */
+
+.products{
+    padding:90px 6%;
+}
+
+.container{
+    max-width:1200px;
+
+    margin:auto;
+}
+
+.section-heading{
+    text-align:center;
+
+    margin-bottom:48px;
+}
+
+.eyebrow{
+    color:#719063;
+
+    font-size:11px;
+
+    font-weight:800;
+
+    letter-spacing:1.5px;
+
+    margin-bottom:12px;
+}
+
+.section-heading h2{
+    font-size:45px;
+
+    letter-spacing:-2.5px;
+
+    margin-bottom:14px;
+}
+
+.section-heading p{
+    max-width:650px;
+
+    margin:auto;
+
+    color:#748078;
+
+    font-size:14px;
+
+    line-height:1.8;
+}
+
+
+/* PRODUCT GRID */
+
+.product-grid{
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:22px;
+}
+
+
+/* =========================================================
+   PRODUCT CARD
+========================================================= */
+
+.product-card{
+    background:#fff;
+
+    border:1px solid #dfe7dc;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    transition:.3s;
+
+    position:relative;
+}
+
+.product-card:hover{
+    transform:translateY(-7px);
+
+    box-shadow:
+        0 25px 55px rgba(51,76,48,.12);
+}
+
+
+/* PRODUCT IMAGE */
+
+.product-image{
+    height:250px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f4f7f2,
+            #fffdf9
+        );
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    position:relative;
+
+    padding:15px;
+}
+
+.product-image img{
+    width:100%;
+
+    height:100%;
+
+    object-fit:contain;
+
+    display:block;
+
+    transition:.35s;
+}
+
+.product-card:hover .product-image img{
+    transform:scale(1.05);
+}
+
+.product-badge{
+    position:absolute;
+
+    top:13px;
+
+    left:13px;
+
+    padding:7px 11px;
+
+    border-radius:20px;
+
+    background:#fff;
+
+    color:#55704e;
+
+    font-size:9px;
+
+    font-weight:bold;
+
+    box-shadow:0 6px 15px rgba(0,0,0,.06);
+}
+
+
+/* PRODUCT INFO */
+
+.product-info{
+    padding:20px;
+}
+
+.product-category{
+    color:#81907f;
+
+    font-size:9px;
+
+    font-weight:bold;
+
+    letter-spacing:1px;
+
+    margin-bottom:8px;
+}
+
+.product-info h3{
+    font-size:19px;
+
+    margin-bottom:8px;
+
+    letter-spacing:-.4px;
+}
+
+.product-info p{
+    color:#778078;
+
+    font-size:11px;
+
+    line-height:1.7;
+
+    min-height:40px;
+
+    margin-bottom:17px;
+}
+
+
+/* PRODUCT ACTIONS */
+
+.product-actions{
+    display:flex;
+
+    gap:9px;
+}
+
+.view-btn{
+    flex:1;
+
+    padding:11px;
+
+    border-radius:11px;
+
+    border:1px solid #dbe4d8;
+
+    background:#fff;
+
+    color:#486446;
+
+    font-size:11px;
+
+    font-weight:bold;
+}
+
+.view-btn:hover{
+    background:#f4f8f2;
+}
+
+.add-btn{
+    flex:1;
+
+    padding:11px;
+
+    border:0;
+
+    border-radius:11px;
+
+    background:#315d35;
+
+    color:#fff;
+
+    font-size:11px;
+
+    font-weight:bold;
+}
+
+.add-btn:hover{
+    background:#244b29;
+}
+
+
+/* =========================================================
+   NATURAL SECTION
+========================================================= */
+
+.natural-section{
+    padding:100px 6%;
+
+    background:#eef5ea;
+}
+
+.natural-grid{
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:.9fr 1.1fr;
+
+    gap:80px;
+
+    align-items:center;
+}
+
+.natural-title{
+    font-size:48px;
+
+    line-height:1.04;
+
+    letter-spacing:-2.5px;
+}
+
+.natural-title span{
+    color:#5b8350;
+}
+
+.natural-text{
+    color:#6c786e;
+
+    font-size:15px;
+
+    line-height:1.9;
+
+    margin-bottom:25px;
+}
+
+.natural-points{
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:13px;
+}
+
+.natural-point{
+    padding:17px;
+
+    background:#fff;
+
+    border:1px solid #dfe8dc;
+
+    border-radius:16px;
+}
+
+.natural-point strong{
+    display:block;
+
+    font-size:13px;
+
+    margin-bottom:5px;
+}
+
+.natural-point span{
+    color:#7b867e;
+
+    font-size:11px;
+}
+
+
+/* =========================================================
+   PROCESS
+========================================================= */
+
+.process{
+    padding:100px 6%;
+
+    background:#fff;
+}
+
+.process-grid{
+    display:grid;
+
+    grid-template-columns:
+        repeat(4,1fr);
+
+    gap:18px;
+}
+
+.process-card{
+    padding:27px;
+
+    border:1px solid #e3e9e2;
+
+    border-radius:21px;
+
+    background:#fafcf9;
+}
+
+.process-number{
+    color:#7d9b73;
+
+    font-size:11px;
+
+    font-weight:bold;
+}
+
+.process-card h3{
+    margin:18px 0 10px;
+
+    font-size:17px;
+}
+
+.process-card p{
+    color:#778178;
+
+    font-size:12px;
+
+    line-height:1.7;
+}
+
+
+/* =========================================================
+   CTA
+========================================================= */
+
+.cta{
+    padding:90px 6%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #315d35,
+            #203e24
+        );
+
+    color:#fff;
+
+    text-align:center;
+}
+
+.cta-inner{
+    max-width:750px;
+
+    margin:auto;
+}
+
+.cta h2{
+    font-size:45px;
+
+    line-height:1.05;
+
+    letter-spacing:-2px;
+
+    margin-bottom:16px;
+}
+
+.cta p{
+    color:#c6d3c7;
+
+    font-size:14px;
+
+    line-height:1.8;
+
+    margin-bottom:28px;
+}
+
+.cta-btn{
+    display:inline-block;
+
+    padding:15px 24px;
+
+    border-radius:30px;
+
+    background:#fff;
+
+    color:#315d35;
+
+    font-size:13px;
+
+    font-weight:bold;
+
+    border:0;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer{
+    padding:50px 6% 35px;
+
+    background:#101c15;
+
+    color:#aab7ac;
+
+    text-align:center;
+}
+
+.footer-brand{
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    margin-bottom:20px;
+}
+
+.footer-brand img{
+    width:58px;
+
+    height:58px;
+
+    object-fit:contain;
+
+    margin-bottom:12px;
+}
+
+.footer-logo{
+    color:#fff;
+
+    font-size:22px;
+
+    font-weight:900;
+
+    letter-spacing:1px;
+}
+
+.footer-logo span{
+    color:#78a46e;
+}
+
+.footer-sub{
+    color:#75a06e;
+
+    font-size:9px;
+
+    font-weight:bold;
+
+    letter-spacing:2px;
+
+    margin-top:5px;
+}
+
+.footer-business{
+    color:#c0cbc2;
+
+    font-size:12px;
+
+    margin-bottom:10px;
+}
+
+footer p{
+    margin-top:8px;
+
+    color:#7e8d82;
+
+    font-size:11px;
+}
+
+.footer-copy{
+    margin-top:20px;
+
+    padding-top:18px;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    color:#68776d;
+
+    font-size:10px;
+}
+
+
+/* =========================================================
+   CART OVERLAY
+========================================================= */
+
+.cart-overlay{
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(15,28,18,.42);
+
+    z-index:3000;
+
+    display:none;
+}
+
+.cart-overlay.show{
+    display:block;
+}
+
+
+/* =========================================================
+   CART DRAWER
+========================================================= */
+
+.cart-drawer{
+    position:fixed;
+
+    top:0;
+
+    right:-470px;
+
+    width:430px;
+
+    max-width:94vw;
+
+    height:100vh;
+
+    background:#fff;
+
+    z-index:4000;
+
+    box-shadow:-20px 0 60px rgba(0,0,0,.15);
+
+    transition:.35s;
+
+    display:flex;
+
+    flex-direction:column;
+}
+
+.cart-drawer.show{
+    right:0;
+}
+
+.cart-header{
+    padding:23px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    border-bottom:1px solid #e5eae4;
+}
+
+.cart-header h3{
+    font-size:20px;
+}
+
+.close-cart{
+    border:0;
+
+    background:#f1f4f0;
+
+    width:34px;
+
+    height:34px;
+
+    border-radius:50%;
+
+    font-size:18px;
+}
+
+.cart-items{
+    flex:1;
+
+    overflow-y:auto;
+
+    padding:20px;
+}
+
+.empty-cart{
+    text-align:center;
+
+    color:#7b857c;
+
+    font-size:13px;
+
+    padding:70px 20px;
+}
+
+.cart-item{
+    display:grid;
+
+    grid-template-columns:65px 1fr auto;
+
+    gap:13px;
+
+    align-items:center;
+
+    padding:13px 0;
+
+    border-bottom:1px solid #edf0ec;
+}
+
+.cart-item-image{
+    width:65px;
+
+    height:65px;
+
+    border-radius:14px;
+
+    background:#eef4e9;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    overflow:hidden;
+}
+
+.cart-item-image img{
+    width:100%;
+
+    height:100%;
+
+    object-fit:contain;
+}
+
+.cart-item h4{
+    font-size:13px;
+
+    margin-bottom:5px;
+}
+
+.cart-item small{
+    color:#879188;
+
+    font-size:10px;
+}
+
+.remove-item{
+    border:0;
+
+    background:none;
+
+    color:#b26050;
+
+    font-size:11px;
+}
+
+.cart-footer{
+    padding:20px;
+
+    border-top:1px solid #e5eae4;
+}
+
+.cart-footer p{
+    color:#707b73;
+
+    font-size:12px;
+
+    line-height:1.6;
+
+    margin-bottom:14px;
+}
+
+.checkout-btn{
+    width:100%;
+
+    padding:14px;
+
+    border:0;
+
+    border-radius:13px;
+
+    background:#315d35;
+
+    color:#fff;
+
+    font-size:13px;
+
+    font-weight:bold;
+}
+
+
+/* =========================================================
+   PRODUCT MODAL
+========================================================= */
+
+.modal-overlay{
+    position:fixed;
+
+    inset:0;
+
+    z-index:5000;
+
+    background:rgba(16,29,19,.55);
+
+    display:none;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:20px;
+}
+
+.modal-overlay.show{
+    display:flex;
+}
+
+.product-modal{
+    width:850px;
+
+    max-width:100%;
+
+    max-height:90vh;
+
+    overflow:auto;
+
+    background:#fff;
+
+    border-radius:25px;
+
+    position:relative;
+}
+
+.modal-close{
+    position:absolute;
+
+    top:16px;
+
+    right:16px;
+
+    width:35px;
+
+    height:35px;
+
+    border:0;
+
+    border-radius:50%;
+
+    background:#f1f4ef;
+
+    font-size:18px;
+
+    z-index:5;
+}
+
+.modal-content{
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+}
+
+.modal-image{
+    min-height:450px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #eef5e9,
+            #fff8ed
+        );
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:30px;
+}
+
+.modal-image img{
+    width:100%;
+
+    height:100%;
+
+    max-height:420px;
+
+    object-fit:contain;
+}
+
+.modal-info{
+    padding:55px 40px;
+}
+
+.modal-info small{
+    color:#789173;
+
+    font-size:10px;
+
+    font-weight:bold;
+
+    letter-spacing:1px;
+}
+
+.modal-info h2{
+    font-size:34px;
+
+    letter-spacing:-1px;
+
+    margin:13px 0;
+}
+
+.modal-info p{
+    color:#727d74;
+
+    font-size:13px;
+
+    line-height:1.8;
+
+    margin-bottom:20px;
+}
+
+.modal-list{
+    list-style:none;
+
+    margin-bottom:25px;
+}
+
+.modal-list li{
+    padding:8px 0;
+
+    border-bottom:1px solid #edf0ec;
+
+    color:#566258;
+
+    font-size:12px;
+}
+
+.modal-add{
+    width:100%;
+
+    padding:14px;
+
+    border:0;
+
+    border-radius:13px;
+
+    background:#315d35;
+
+    color:#fff;
+
+    font-size:13px;
+
+    font-weight:bold;
+}
+
+
+/* =========================================================
+   ENQUIRY MODAL
+========================================================= */
+
+.enquiry-overlay{
+    position:fixed;
+
+    inset:0;
+
+    z-index:6000;
+
+    background:rgba(16,29,19,.55);
+
+    display:none;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:20px;
+}
+
+.enquiry-overlay.show{
+    display:flex;
+}
+
+.enquiry-box{
+    width:650px;
+
+    max-width:100%;
+
+    background:#fff;
+
+    border-radius:25px;
+
+    padding:35px;
+
+    position:relative;
+}
+
+.enquiry-box h2{
+    font-size:27px;
+
+    margin-bottom:7px;
+}
+
+.enquiry-box>p{
+    color:#7a847c;
+
+    font-size:12px;
+
+    line-height:1.7;
+
+    margin-bottom:22px;
+}
+
+.enquiry-close{
+    position:absolute;
+
+    top:15px;
+
+    right:15px;
+
+    width:34px;
+
+    height:34px;
+
+    border:0;
+
+    border-radius:50%;
+
+    background:#f1f4ef;
+}
+
+.form-grid{
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:13px;
+}
+
+.form-group{
+    margin-bottom:14px;
+}
+
+.form-group.full{
+    grid-column:1 / -1;
+}
+
+.form-group label{
+    display:block;
+
+    font-size:11px;
+
+    font-weight:bold;
+
+    color:#526054;
+
+    margin-bottom:6px;
+}
+
+.form-group input,
+.form-group textarea{
+    width:100%;
+
+    padding:12px 13px;
+
+    border:1px solid #dce4da;
+
+    border-radius:11px;
+
+    outline:none;
+
+    font-size:12px;
+
+    color:#26352a;
+
+    background:#fbfcfa;
+}
+
+.form-group input:focus,
+.form-group textarea:focus{
+    border-color:#71966b;
+
+    background:#fff;
+}
+
+.form-group textarea{
+    min-height:90px;
+
+    resize:vertical;
+}
+
+.submit-enquiry{
+    width:100%;
+
+    border:0;
+
+    padding:14px;
+
+    border-radius:12px;
+
+    background:#315d35;
+
+    color:#fff;
+
+    font-weight:bold;
+
+    font-size:13px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media(max-width:1000px){
+
+    .hero-inner{
+        grid-template-columns:1fr;
+    }
+
+    .hero-visual{
+        min-height:380px;
+    }
+
+    .product-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .natural-grid{
+        grid-template-columns:1fr;
+
+        gap:40px;
+    }
+
+    .process-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+}
+
+@media(max-width:700px){
+
+    header{
+        height:70px;
+
+        padding:0 5%;
+    }
+
+    .logo img{
+        width:43px;
+
+        height:43px;
+    }
+
+    .logo-company{
+        font-size:17px;
+    }
+
+    .logo-sub{
+        font-size:7px;
+    }
+
+    .nav{
+        gap:8px;
+    }
+
+    .nav a{
+        display:none;
+    }
+
+    .cart-button{
+        padding:10px 13px;
+
+        font-size:11px;
+    }
+
+    .hero{
+        padding:55px 5%;
+    }
+
+    .hero h1{
+        font-size:48px;
+
+        letter-spacing:-2.5px;
+    }
+
+    .hero-visual{
+        min-height:350px;
+    }
+
+    .hero-circle{
+        width:260px;
+
+        height:260px;
+    }
+
+
+
+    .float-one{
+        right:-5px;
+    }
+
+    .float-two{
+        left:-5px;
+    }
+
+    .float-three{
+        right:0;
+    }
+
+    .product-grid{
+        grid-template-columns:1fr;
+    }
+
+    .section-heading h2{
+        font-size:37px;
+    }
+
+    .natural-title{
+        font-size:38px;
+    }
+
+    .natural-points{
+        grid-template-columns:1fr;
+    }
+
+    .process-grid{
+        grid-template-columns:1fr;
+    }
+
+    .modal-content{
+        grid-template-columns:1fr;
+    }
+
+    .modal-image{
+        min-height:260px;
+    }
+
+    .modal-info{
+        padding:30px;
+    }
+
+    .form-grid{
+        grid-template-columns:1fr;
+    }
+
+    .form-group.full{
+        grid-column:auto;
+    }
+
+}
+
+
+
+/* =========================================================
+   ZYNGEN CHATBOT
+========================================================= */
+.zyngen-chat-button{position:fixed;right:24px;bottom:24px;width:62px;height:62px;border:0;border-radius:50%;background:linear-gradient(135deg,#1f7a4d,#3fa76d);color:#fff;font-size:28px;cursor:pointer;z-index:9998;box-shadow:0 10px 30px rgba(31,122,77,.35);display:flex;align-items:center;justify-content:center;transition:.3s ease}
+.zyngen-chat-button:hover{transform:scale(1.08);box-shadow:0 14px 35px rgba(31,122,77,.45)}
+.zyngen-chat-button .chat-close{display:none}.zyngen-chat-button.active .chat-icon{display:none}.zyngen-chat-button.active .chat-close{display:block}
+.zyngen-chatbox{position:fixed;right:24px;bottom:98px;width:370px;max-width:calc(100vw - 30px);height:560px;background:#fff;border-radius:22px;overflow:hidden;z-index:9999;box-shadow:0 20px 60px rgba(0,0,0,.18),0 5px 20px rgba(31,122,77,.12);display:flex;flex-direction:column;opacity:0;visibility:hidden;transform:translateY(20px) scale(.96);transition:opacity .3s ease,visibility .3s ease,transform .3s ease}
+.zyngen-chatbox.active{opacity:1;visibility:visible;transform:translateY(0) scale(1)}
+.zyngen-chat-header{background:linear-gradient(135deg,#185c3a,#2e8b57);color:#fff;padding:18px;display:flex;align-items:center;gap:12px}
+.chatbot-logo{width:43px;height:43px;background:#fff;border-radius:50%;padding:5px;object-fit:contain}.chatbot-header-content{flex:1}.chatbot-header-content strong{display:block;font-size:16px}.chatbot-header-content span{display:flex;align-items:center;gap:6px;font-size:12px;opacity:.9;margin-top:3px}.chatbot-online-dot{width:7px;height:7px;border-radius:50%;background:#9cffbd;display:inline-block}
+.zyngen-chat-messages{flex:1;padding:18px;overflow-y:auto;background:#f7faf7}.chat-message{display:flex;margin-bottom:13px}.chat-message.bot{justify-content:flex-start}.chat-message.user{justify-content:flex-end}.chat-bubble{max-width:82%;padding:11px 14px;border-radius:15px;font-size:13px;line-height:1.55}.chat-message.bot .chat-bubble{background:#fff;color:#26352d;border:1px solid #e4ece6;border-bottom-left-radius:5px}.chat-message.user .chat-bubble{background:#2e8b57;color:#fff;border-bottom-right-radius:5px}
+.chat-quick-options{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}.chat-quick-btn{border:1px solid #cfe4d5;background:#fff;color:#276d47;border-radius:20px;padding:8px 11px;font-size:11px;cursor:pointer;transition:.2s}.chat-quick-btn:hover{background:#eaf6ed;border-color:#9ccbaa}
+.chat-typing{display:none!important;margin-bottom:12px}.chat-typing.show{display:flex!important}.typing-bubble{background:#fff;border:1px solid #e4ece6;border-radius:15px;padding:11px 14px}.typing-bubble span{display:inline-block;width:6px;height:6px;background:#8aaa98;border-radius:50%;margin:0 2px;animation:typing 1.2s infinite}.typing-bubble span:nth-child(2){animation-delay:.15s}.typing-bubble span:nth-child(3){animation-delay:.3s}@keyframes typing{0%,60%,100%{transform:translateY(0);opacity:.4}30%{transform:translateY(-4px);opacity:1}}
+.zyngen-chat-input-area{padding:11px;background:#fff;border-top:1px solid #edf1ed;display:flex;gap:8px}.zyngen-chat-input{flex:1;height:42px;border:1px solid #dce7df;border-radius:22px;padding:0 15px;outline:none;font-size:13px;background:#fafcfa}.zyngen-chat-input:focus{border-color:#65a77d;background:#fff}.zyngen-chat-send{width:42px;height:42px;border:0;border-radius:50%;background:#2e8b57;color:#fff;cursor:pointer;font-size:17px}.zyngen-chat-send:hover{background:#216b42;transform:scale(1.05)}
+@media(max-width:600px){.zyngen-chat-button{right:16px;bottom:16px;width:58px;height:58px}.zyngen-chatbox{right:10px;bottom:85px;width:calc(100vw - 20px);height:calc(100vh - 120px);max-height:600px;border-radius:20px}}
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
+<header>
+
+    <a href="index.html" class="logo">
+
+        <img
+            src="logo.png"
+            alt="ZynGen Enterprises Logo"
+        >
+
+        <div class="logo-text">
+
+            <div class="logo-company">
+                ZynGen
+            </div>
+
+            <div class="logo-sub">
+                ENTERPRISES
+            </div>
+
+        </div>
+
+    </a>
+
+
+    <nav class="nav">
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="#products">
+            Products
+        </a>
+
+        <a href="#about">
+            About
+        </a>
+
+        <a href="#process">
+            Our Approach
+        </a>
+
+        <button
+            class="cart-button"
+            onclick="openCart()"
+        >
+
+            🛒 Cart
+
+            <span
+                class="cart-count"
+                id="cartCount"
+            >
+                0
+            </span>
+
+        </button>
+
+    </nav>
+
+</header>
+
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-inner">
+
+
+        <div>
+
+            <div class="hero-label">
+                ZYNGEN · AGRI & NATURAL PRODUCTS
+            </div>
+
+
+            <h1>
+
+                Naturally good.<br>
+
+                <span>Simply better.</span>
+
+            </h1>
+
+
+            <p>
+
+                Discover a carefully selected range of
+                agriculture, food and natural products
+                developed with a focus on quality,
+                authenticity and everyday use.
+
+            </p>
+
+
+            <div class="hero-buttons">
+
+                <a
+                    href="#products"
+                    class="primary-btn"
+                >
+                    Explore Products →
+                </a>
+
+
+                <button
+                    class="secondary-btn"
+                    onclick="openEnquiry()"
+                >
+                    Make an Enquiry
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="hero-visual">
+
+
+            <div class="hero-circle">
+
+    <div class="hero-circle-inner">
+
+        <div class="leaf">
+            <img
+                src="nature.jpeg"
+                alt="ZynGen Natural Product"
+            >
+        </div>
+
+        <strong>
+            ZYNGEN
+        </strong>
+
+        <span>
+            Agri · Food · Natural
+        </span>
+
+    </div>
+
+</div>
+
+
+            <div class="floating float-one">
+
+                <strong>
+                    Natural Products
+                </strong>
+
+                <span>
+                    Selected with care
+                </span>
+
+            </div>
+
+
+            <div class="floating float-two">
+
+                <strong>
+                    Quality Focused
+                </strong>
+
+                <span>
+                    From source to customer
+                </span>
+
+            </div>
+
+
+            <div class="floating float-three">
+
+                <strong>
+                    Everyday Essentials
+                </strong>
+
+                <span>
+                    Made for modern living
+                </span>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     CATEGORY BAR
+========================================================= -->
+
+<section class="category-bar">
+
+    <div class="category-inner">
+
+        <button
+            class="category-btn active"
+            onclick="filterProducts('all',this)"
+        >
+            All Products
+        </button>
+
+        <button
+            class="category-btn"
+            onclick="filterProducts('oil',this)"
+        >
+            Natural Oils
+        </button>
+
+        <button
+            class="category-btn"
+            onclick="filterProducts('food',this)"
+        >
+            Food Products
+        </button>
+
+        <button
+            class="category-btn"
+            onclick="filterProducts('honey',this)"
+        >
+            Honey
+        </button>
+
+        <button
+            class="category-btn"
+            onclick="filterProducts('tea',this)"
+        >
+            Tea Products
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     PRODUCTS
+========================================================= -->
+
+<section class="products" id="products">
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+            <div class="eyebrow">
+                ZYNGEN NATURAL PRODUCTS
+            </div>
+
+            <h2>
+                Pure products.<br>
+                Naturally selected.
+            </h2>
+
+            <p>
+
+                Explore our range of natural oils,
+                food products, honey and premium tea
+                products selected with a focus on
+                quality and everyday use.
+
+            </p>
+
+        </div>
+
+
+
+        <div
+            class="product-grid"
+            id="productGrid"
+        >
+
+
+            <!-- =================================================
+                 COCONUT OIL
+            ================================================= -->
+
+            <div
+                class="product-card"
+                data-category="oil"
+            >
+
+                <div class="product-image">
+
+                    <img
+                        src="coconut-oil.jpeg"
+                        alt="ZynGen Coconut Oil"
+                        onerror="this.style.display='none'"
+                    >
+
+                    <div class="product-badge">
+                        NATURAL
+                    </div>
+
+                </div>
+
+
+                <div class="product-info">
+
+                    <div class="product-category">
+                        NATURAL OIL
+                    </div>
+
+                    <h3>
+                        Coconut Oil
+                    </h3>
+
+                    <p>
+                        Naturally selected coconut oil
+                        suitable for everyday use.<br>
+                        1L , 500ml , 300ml
+                    </p>
+
+
+                    <div class="product-actions">
+
+                        <button
+                            class="view-btn"
+                            onclick="showProduct(
+                                'Coconut Oil',
+                                'Natural Oil',
+                                'coconut-oil.jpeg',
+                                'Naturally selected coconut oil suitable for everyday food and household use.'
+                            )"
+                        >
+                            View Details
+                        </button>
+
+                        <button
+                            class="add-btn"
+                            onclick="addToCart(
+                                'Coconut Oil',
+                                'coconut-oil.jpeg'
+                            )"
+                        >
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 GROUNDNUT OIL
+            ================================================= -->
+
+            <div
+                class="product-card"
+                data-category="oil"
+            >
+
+                <div class="product-image">
+
+                    <img
+                        src="groundnut-oil.jpeg"
+                        alt="ZynGen Groundnut Oil"
+                        onerror="this.style.display='none'"
+                    >
+
+                    <div class="product-badge">
+                        NATURAL
+                    </div>
+
+                </div>
+
+
+                <div class="product-info">
+
+                    <div class="product-category">
+                        NATURAL OIL
+                    </div>
+
+                    <h3>
+                        Groundnut Oil
+                    </h3>
+
+                    <p>
+                        Selected groundnut oil for
+                        everyday cooking requirements.<br>
+                        1L , 500ml , 300ml
+                    </p>
+
+
+                    <div class="product-actions">
+
+                        <button
+                            class="view-btn"
+                            onclick="showProduct(
+                                'Groundnut Oil',
+                                'Natural Oil',
+                                'groundnut-oil.jpeg',
+                                'Selected groundnut oil suitable for everyday cooking and food applications.'
+                            )"
+                        >
+                            View Details
+                        </button>
+
+                        <button
+                            class="add-btn"
+                            onclick="addToCart(
+                                'Groundnut Oil',
+                                'groundnut-oil.jpeg'
+                            )"
+                        >
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 CASTOR OIL
+            ================================================= -->
+
+            <div
+                class="product-card"
+                data-category="oil"
+            >
+
+                <div class="product-image">
+
+                    <img
+                        src="castor-oil.jpeg"
+                        alt="ZynGen Castor Oil"
+                        onerror="this.style.display='none'"
+                    >
+
+                    <div class="product-badge">
+                        NATURAL
+                    </div>
+
+                </div>
+
+
+                <div class="product-info">
+
+                    <div class="product-category">
+                        NATURAL OIL
+                    </div>
+
+                    <h3>
+                        Castor Oil
+                    </h3>
+
+                    <p>
+                        Carefully selected castor oil
+                        for suitable applications.<br>
+                        1L , 500ml , 300ml
+                    </p>
+
+
+                    <div class="product-actions">
+
+                        <button
+                            class="view-btn"
+                            onclick="showProduct(
+                                'Castor Oil',
+                                'Natural Oil',
+                                'castor-oil.jpeg',
+                                'Carefully selected castor oil intended for suitable food, household and natural product applications.'
+                            )"
+                        >
+                            View Details
+                        </button>
+
+                        <button
+                            class="add-btn"
+                            onclick="addToCart(
+                                'Castor Oil',
+                                'castor-oil.jpeg'
+                            )"
+                        >
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 SESAME OIL
+            ================================================= -->
+
+            <div
+                class="product-card"
+                data-category="oil"
+            >
+
+                <div class="product-image">
+
+                    <img
+                        src="sesame-oil.jpeg"
+                        alt="ZynGen Sesame Oil"
+                        onerror="this.style.display='none'"
+                    >
+
+                    <div class="product-badge">
+                        NATURAL
+                    </div>
+
+                </div>
+
+
+                <div class="product-info">
+
+                    <div class="product-category">
+                        NATURAL OIL
+                    </div>
+
+                    <h3>
+                        Sesame Oil
+                    </h3>
+
+                    <p>
+                        Naturally selected sesame oil
+                        for everyday food use.<br>
+                        1L , 500ml , 300ml
+                    </p>
+
+
+                    <div class="product-actions">
+
+                        <button
+                            class="view-btn"
+                            onclick="showProduct(
+                                'Sesame Oil',
+                                'Natural Oil',
+                                'sesame-oil.jpeg',
+                                'Naturally selected sesame oil suitable for everyday cooking and food applications.'
+                            )"
+                        >
+                            View Details
+                        </button>
+
+                        <button
+                            class="add-btn"
+                            onclick="addToCart(
+                                'Sesame Oil',
+                                'sesame-oil.jpeg'
+                            )"
+                        >
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 BROWN SUGAR
+            ================================================= -->
+
+            <div
+                class="product-card"
+                data-category="food"
+            >
+
+                <div class="product-image">
+
+                    <img
+                        src="brown-sugar.jpeg"
+                        alt="ZynGen Pure Brown Sugar"
+                        onerror="this.style.display='none'"
+                    >
+
+                    <div class="product-badge">
+                        FOOD
+                    </div>
+
+                </div>
+
+
+                <div class="product-info">
+
+                    <div class="product-category">
+                        FOOD PRODUCTS
+                    </div>
+
+                    <h3>
+                        Pure Brown Sugar
+                    </h3>
+
+                    <p>
+                        Brown sugar suitable for beverages,
+                        cooking and baking.<br>
+                        1Kg , 500g , 250g
+                    </p>
+                
+
+
+                    <div class="product-actions">
+
+                        <button
+                            class="view-btn"
+                            onclick="showProduct(
+                                'Pure Brown Sugar',
+                                'Food Products',
+                                'brown-sugar.jpeg',
+                                'Pure brown sugar suitable for beverages, cooking and baking applications.'
+                            )"
+                        >
+                            View Details
+                        </button>
+
+                        <button
+                            class="add-btn"
+                            onclick="addToCart(
+                                'Pure Brown Sugar',
+                                'brown-sugar.jpeg'
+                            )"
+                        >
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 WILD HONEY
+            ================================================= -->
+
+            <div
+                class="product-card"
+                data-category="honey"
+            >
+
+                <div class="product-image">
+
+                    <img
+                        src="pure-honey.jpeg"
+                        alt="ZynGen Pure Honey"
+                        onerror="this.style.display='none'"
+                    >
+
+                    <div class="product-badge">
+                        NATURAL
+                    </div>
+
+                </div>
+
+
+                <div class="product-info">
+
+                    <div class="product-category">
+                        NATURAL HONEY
+                    </div>
+
+                    <h3>
+                        Pure Honey
+                    </h3>
+
+                    <p>
+                        Naturally sourced honey selected
+                        with a focus on quality.<br>
+                        1Kg , 500g
+                    </p>
+
+
+                    <div class="product-actions">
+
+                        <button
+                            class="view-btn"
+                            onclick="showProduct(
+                                'Pure Honey',
+                                'Natural Honey',
+                                'pure-honey.jpeg',
+                                'Naturally sourced wild honey selected with a focus on quality and everyday use.'
+                            )"
+                        >
+                            View Details
+                        </button>
+
+                        <button
+                            class="add-btn"
+                            onclick="addToCart(
+                                'Pure Honey',
+                                'pure-honey.jpeg'
+                            )"
+                        >
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 REGULAR TEA
+            ================================================= -->
+
+            <div
+                class="product-card"
+                data-category="tea"
+            >
+
+                <div class="product-image">
+
+                    <img
+                        src="regular-tea.jpeg"
+                        alt="ZynGen Regular Tea Powder"
+                        onerror="this.style.display='none'"
+                    >
+
+                    <div class="product-badge">
+                        TEA
+                    </div>
+
+                </div>
+
+
+                <div class="product-info">
+
+                    <div class="product-category">
+                        TEA PRODUCTS
+                    </div>
+
+                    <h3>
+                        Regular Tea Powder
+                    </h3>
+
+                    <p>
+                        Carefully selected tea powder
+                        for everyday brewing. <br>
+                        WholeSale , 1Kg , 500g , 250g , 100g
+                    </p>
+
+
+                    <div class="product-actions">
+
+                        <button
+                            class="view-btn"
+                            onclick="showProduct(
+                                'Regular Tea Powder',
+                                'Tea Products',
+                                'regular-tea.jpeg',
+                                'Carefully selected regular tea powder suitable for everyday tea preparation.'
+                            )"
+                        >
+                            View Details
+                        </button>
+
+                        <button
+                            class="add-btn"
+                            onclick="addToCart(
+                                'Regular Tea Powder',
+                                'regular-tea.jpeg'
+                            )"
+                        >
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 PREMIUM TEA
+            ================================================= -->
+
+            <div
+                class="product-card"
+                data-category="tea"
+            >
+
+                <div class="product-image">
+
+                    <img
+                        src="premium-tea.jpeg"
+                        alt="ZynGen Premium Tea Powder"
+                        onerror="this.style.display='none'"
+                    >
+
+                    <div class="product-badge">
+                        PREMIUM
+                    </div>
+
+                </div>
+
+
+                <div class="product-info">
+
+                    <div class="product-category">
+                        TEA PRODUCTS
+                    </div>
+
+                    <h3>
+                        Premium Tea Powder
+                    </h3>
+
+                    <p>
+                        Premium tea selection developed
+                        for a richer tea experience.<br>
+                        WholeSale , 1Kg , 500g , 250g , 100g
+                    </p>
+
+
+                    <div class="product-actions">
+
+                        <button
+                            class="view-btn"
+                            onclick="showProduct(
+                                'Premium Tea Powder',
+                                'Tea Products',
+                                'premium-tea.jpeg',
+                                'Premium tea powder selected for a richer everyday tea experience.'
+                            )"
+                        >
+                            View Details
+                        </button>
+
+                        <button
+                            class="add-btn"
+                            onclick="addToCart(
+                                'Premium Tea Powder',
+                                'premium-tea.jpeg'
+                            )"
+                        >
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 SIGNATURE TEA
+            ================================================= -->
+
+            <div
+                class="product-card"
+                data-category="tea"
+            >
+
+                <div class="product-image">
+
+                    <img
+                        src="signature-tea.jpeg"
+                        alt="ZynGen Signature Tea Powder"
+                        onerror="this.style.display='none'"
+                    >
+
+                    <div class="product-badge">
+                        SIGNATURE
+                    </div>
+
+                </div>
+
+
+                <div class="product-info">
+
+                    <div class="product-category">
+                        TEA PRODUCTS
+                    </div>
+
+                    <h3>
+                        Signature Tea Powder
+                    </h3>
+
+                    <p>
+                        Signature tea blend selected for
+                        a distinctive tea experience.<br>
+                        WholeSale , 1Kg , 500g , 250g , 100g
+                    </p>
+
+
+                    <div class="product-actions">
+
+                        <button
+                            class="view-btn"
+                            onclick="showProduct(
+                                'Signature Tea Powder',
+                                'Tea Products',
+                                'signature-tea.jpeg',
+                                'Signature tea powder selected for a distinctive and premium tea experience.'
+                            )"
+                        >
+                            View Details
+                        </button>
+
+                        <button
+                            class="add-btn"
+                            onclick="addToCart(
+                                'Signature Tea Powder',
+                                'signature-tea.jpeg'
+                            )"
+                        >
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     ABOUT
+========================================================= -->
+
+<section class="natural-section" id="about">
+
+    <div class="natural-grid">
+
+
+        <div>
+
+            <div class="eyebrow">
+                OUR PHILOSOPHY
+            </div>
+
+            <h2 class="natural-title">
+
+                From nature<br>
+
+                <span>to everyday life.</span>
+
+            </h2>
+
+        </div>
+
+
+        <div>
+
+            <p class="natural-text">
+
+                At ZynGen Enterprises, our Agri & Natural
+                Products division focuses on bringing
+                carefully selected food, agriculture and
+                natural products closer to customers
+                through a simple and transparent product
+                experience.
+
+            </p>
+
+
+            <div class="natural-points">
+
+
+                <div class="natural-point">
+
+                    <strong>
+                        Quality Focus
+                    </strong>
+
+                    <span>
+                        Products selected with quality in mind.
+                    </span>
+
+                </div>
+
+
+                <div class="natural-point">
+
+                    <strong>
+                        Natural Approach
+                    </strong>
+
+                    <span>
+                        Focus on authentic natural products.
+                    </span>
+
+                </div>
+
+
+                <div class="natural-point">
+
+                    <strong>
+                        Customer First
+                    </strong>
+
+                    <span>
+                        Simple enquiry and ordering experience.
+                    </span>
+
+                </div>
+
+
+                <div class="natural-point">
+
+                    <strong>
+                        Growing Range
+                    </strong>
+
+                    <span>
+                        New products can be added easily.
+                    </span>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     PROCESS
+========================================================= -->
+
+<section class="process" id="process">
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+            <div class="eyebrow">
+                OUR APPROACH
+            </div>
+
+            <h2>
+                Simple. Careful. Reliable.
+            </h2>
+
+            <p>
+                From product selection to customer
+                enquiry, we focus on creating a simple
+                and reliable experience.
+            </p>
+
+        </div>
+
+
+        <div class="process-grid">
+
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    01
+                </div>
+
+                <h3>
+                    Select
+                </h3>
+
+                <p>
+                    Identify suitable agriculture,
+                    food and natural products.
+                </p>
+
+            </div>
+
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    02
+                </div>
+
+                <h3>
+                    Evaluate
+                </h3>
+
+                <p>
+                    Focus on quality, usability and
+                    customer requirements.
+                </p>
+
+            </div>
+
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    03
+                </div>
+
+                <h3>
+                    Present
+                </h3>
+
+                <p>
+                    Make product information simple and
+                    easy for customers to understand.
+                </p>
+
+            </div>
+
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    04
+                </div>
+
+                <h3>
+                    Deliver
+                </h3>
+
+                <p>
+                    Convert customer enquiries into a
+                    clear and convenient order process.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     CTA
+========================================================= -->
+
+<section class="cta">
+
+    <div class="cta-inner">
+
+        <div
+            class="eyebrow"
+            style="color:#a9c29f;"
+        >
+            HAVE A REQUIREMENT?
+        </div>
+
+
+        <h2>
+            Looking for a product?
+        </h2>
+
+
+        <p>
+
+            Add your required products to the enquiry
+            cart and send your details to our team.
+            We will get back to you with availability
+            and further information.
+
+        </p>
+
+
+        <button
+            class="cta-btn"
+            onclick="openEnquiry()"
+        >
+            Send Product Enquiry →
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer>
+
+    <div class="footer-brand">
+
+        <img
+            src="logo.png"
+            alt="ZynGen Enterprises Logo"
+        >
+
+        <div class="footer-logo">
+            ZynGen
+        </div>
+
+        <div class="footer-sub">
+            ENTERPRISES
+        </div>
+
+    </div>
+
+
+    <div class="footer-business">
+        Agri Products · Food Products · Natural Products
+    </div>
+
+
+    <p>
+        Salem, Tamil Nadu, India
+        ·
+        +91 93634 04447
+        ·
+        Agri.zyngen@gmail.com
+    </p>
+
+
+    <div class="footer-copy">
+        © 2026 ZynGen Enterprises. All Rights Reserved.
+    </div>
+
+</footer>
+
+
+
+<!-- =========================================================
+     CART OVERLAY
+========================================================= -->
+
+<div
+    class="cart-overlay"
+    id="cartOverlay"
+    onclick="closeCart()"
+></div>
+
+
+
+<!-- =========================================================
+     CART DRAWER
+========================================================= -->
+
+<div
+    class="cart-drawer"
+    id="cartDrawer"
+>
+
+
+    <div class="cart-header">
+
+        <h3>
+            Your Enquiry Cart
+        </h3>
+
+        <button
+            class="close-cart"
+            onclick="closeCart()"
+        >
+            ×
+        </button>
+
+    </div>
+
+
+    <div
+        class="cart-items"
+        id="cartItems"
+    >
+
+        <div class="empty-cart">
+
+            Your enquiry cart is empty.
+
+            <br><br>
+
+            Add products to continue.
+
+        </div>
+
+    </div>
+
+
+    <div class="cart-footer">
+
+        <p>
+            No prices are displayed.
+            Your selected products will be
+            included in the enquiry.
+        </p>
+
+        <button
+            class="checkout-btn"
+            onclick="openEnquiry()"
+        >
+            Continue with Enquiry →
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- =========================================================
+     PRODUCT MODAL
+========================================================= -->
+
+<div
+    class="modal-overlay"
+    id="productModal"
+    onclick="closeProduct(event)"
+>
+
+    <div
+        class="product-modal"
+        onclick="event.stopPropagation()"
+    >
+
+        <button
+            class="modal-close"
+            onclick="closeProduct()"
+        >
+            ×
+        </button>
+
+
+        <div class="modal-content">
+
+
+            <div
+                class="modal-image"
+                id="modalImage"
+            >
+            </div>
+
+
+            <div class="modal-info">
+
+                <small id="modalCategory">
+                    NATURAL PRODUCTS
+                </small>
+
+
+                <h2 id="modalTitle">
+                    Product
+                </h2>
+
+
+                <p id="modalDescription">
+                    Product description.
+                </p>
+
+
+                <ul class="modal-list">
+
+                    <li>
+                        ✓ Quality-focused product selection
+                    </li>
+
+                    <li>
+                        ✓ Suitable for everyday use
+                    </li>
+
+                    <li>
+                        ✓ Product enquiry available
+                    </li>
+
+                </ul>
+
+
+                <button
+                    class="modal-add"
+                    onclick="addModalProduct()"
+                >
+                    Add to Enquiry Cart
+                </button>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =========================================================
+     ENQUIRY MODAL
+========================================================= -->
+
+<div
+    class="enquiry-overlay"
+    id="enquiryModal"
+>
+
+    <div class="enquiry-box">
+
+
+        <button
+            class="enquiry-close"
+            onclick="closeEnquiry()"
+        >
+            ×
+        </button>
+
+
+        <h2>
+            Product Enquiry
+        </h2>
+
+
+        <p>
+            Enter your details and requirement.
+            Your enquiry will open in WhatsApp.
+        </p>
+
+
+        <div class="form-grid">
+
+
+            <div class="form-group">
+
+                <label>
+                    Full Name *
+                </label>
+
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="Your name"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    Mobile Number *
+                </label>
+
+                <input
+                    type="tel"
+                    id="customerPhone"
+                    placeholder="Your mobile number"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    id="customerEmail"
+                    placeholder="Your email"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    Location
+                </label>
+
+                <input
+                    type="text"
+                    id="customerLocation"
+                    placeholder="City / District"
+                >
+
+            </div>
+
+
+            <div class="form-group full">
+
+                <label>
+                    Selected Products
+                </label>
+
+                <textarea
+                    id="selectedProducts"
+                    placeholder="Products you are interested in"
+                ></textarea>
+
+            </div>
+
+
+            <div class="form-group full">
+
+                <label>
+                    Additional Requirement
+                </label>
+
+                <textarea
+                    id="customerMessage"
+                    placeholder="Tell us about your requirement..."
+                ></textarea>
+
+            </div>
+
+
+        </div>
+
+
+        <button
+            class="submit-enquiry"
+            onclick="sendEnquiry()"
+        >
+            Send Enquiry on WhatsApp ↗
+        </button>
+
+
+    </div>
+
+</div>
+
+
+
+<script>
+
+/* =========================================================
+   CART DATA
+========================================================= */
+
+let cart = [];
+
+let selectedModalProduct = {
+    name:"",
+    image:""
+};
+
+
+/* =========================================================
+   FILTER PRODUCTS
+========================================================= */
+
+function filterProducts(category,button){
+
+    const cards =
+        document.querySelectorAll(".product-card");
+
+    const buttons =
+        document.querySelectorAll(".category-btn");
+
+
+    buttons.forEach(btn=>{
+        btn.classList.remove("active");
+    });
+
+
+    button.classList.add("active");
+
+
+    cards.forEach(card=>{
+
+        if(
+            category === "all" ||
+            card.dataset.category === category
+        ){
+
+            card.style.display = "block";
+
+        }
+        else{
+
+            card.style.display = "none";
+
+        }
+
+    });
+
+}
+
+
+/* =========================================================
+   ADD TO CART
+========================================================= */
+
+function addToCart(name,image){
+
+    const existing =
+        cart.find(item => item.name === name);
+
+
+    if(existing){
+
+        existing.quantity++;
+
+    }
+    else{
+
+        cart.push({
+            name:name,
+            image:image,
+            quantity:1
+        });
+
+    }
+
+
+    updateCart();
+
+    openCart();
+
+}
+
+
+/* =========================================================
+   UPDATE CART
+========================================================= */
+
+function updateCart(){
+
+    const cartItems =
+        document.getElementById("cartItems");
+
+    const cartCount =
+        document.getElementById("cartCount");
+
+
+    let totalQuantity = 0;
+
+
+    cart.forEach(item=>{
+        totalQuantity += item.quantity;
+    });
+
+
+    cartCount.textContent =
+        totalQuantity;
+
+
+    if(cart.length === 0){
+
+        cartItems.innerHTML = `
+
+            <div class="empty-cart">
+
+                Your enquiry cart is empty.
+
+                <br><br>
+
+                Add products to continue.
+
+            </div>
+
+        `;
+
+        return;
+
+    }
+
+
+    cartItems.innerHTML = "";
+
+
+    cart.forEach((item,index)=>{
+
+        const div =
+            document.createElement("div");
+
+
+        div.className =
+            "cart-item";
+
+
+        div.innerHTML = `
+
+            <div class="cart-item-image">
+
+                <img
+                    src="${item.image}"
+                    alt="${item.name}"
+                >
+
+            </div>
+
+            <div>
+
+                <h4>
+                    ${item.name}
+                </h4>
+
+                <small>
+                    Quantity: ${item.quantity}
+                </small>
+
+            </div>
+
+            <button
+                class="remove-item"
+                onclick="removeCartItem(${index})"
+            >
+                Remove
+            </button>
+
+        `;
+
+
+        cartItems.appendChild(div);
+
+    });
+
+}
+
+
+/* =========================================================
+   REMOVE CART ITEM
+========================================================= */
+
+function removeCartItem(index){
+
+    cart.splice(index,1);
+
+    updateCart();
+
+}
+
+
+/* =========================================================
+   OPEN CART
+========================================================= */
+
+function openCart(){
+
+    document
+        .getElementById("cartDrawer")
+        .classList.add("show");
+
+    document
+        .getElementById("cartOverlay")
+        .classList.add("show");
+
+}
+
+
+/* =========================================================
+   CLOSE CART
+========================================================= */
+
+function closeCart(){
+
+    document
+        .getElementById("cartDrawer")
+        .classList.remove("show");
+
+    document
+        .getElementById("cartOverlay")
+        .classList.remove("show");
+
+}
+
+
+/* =========================================================
+   PRODUCT MODAL
+========================================================= */
+
+function showProduct(
+    name,
+    category,
+    image,
+    description
+){
+
+    selectedModalProduct = {
+        name:name,
+        image:image
+    };
+
+
+    document
+        .getElementById("modalTitle")
+        .textContent = name;
+
+
+    document
+        .getElementById("modalCategory")
+        .textContent =
+        category.toUpperCase();
+
+
+    document
+        .getElementById("modalDescription")
+        .textContent = description;
+
+
+    document
+        .getElementById("modalImage")
+        .innerHTML = `
+
+            <img
+                src="${image}"
+                alt="${name}"
+            >
+
+        `;
+
+
+    document
+        .getElementById("productModal")
+        .classList.add("show");
+
+}
+
+
+/* =========================================================
+   CLOSE PRODUCT MODAL
+========================================================= */
+
+function closeProduct(){
+
+    document
+        .getElementById("productModal")
+        .classList.remove("show");
+
+}
+
+
+/* =========================================================
+   ADD MODAL PRODUCT
+========================================================= */
+
+function addModalProduct(){
+
+    addToCart(
+        selectedModalProduct.name,
+        selectedModalProduct.image
+    );
+
+    closeProduct();
+
+}
+
+
+/* =========================================================
+   OPEN ENQUIRY
+========================================================= */
+
+function openEnquiry(){
+
+    closeCart();
+
+
+    let productsText = "";
+
+
+    if(cart.length > 0){
+
+        productsText =
+            cart.map(item =>
+                item.name +
+                " - Qty: " +
+                item.quantity
+            ).join("\n");
+
+    }
+
+
+    document
+        .getElementById("selectedProducts")
+        .value = productsText;
+
+
+    document
+        .getElementById("enquiryModal")
+        .classList.add("show");
+
+}
+
+
+/* =========================================================
+   CLOSE ENQUIRY
+========================================================= */
+
+function closeEnquiry(){
+
+    document
+        .getElementById("enquiryModal")
+        .classList.remove("show");
+
+}
+
+
+/* =========================================================
+   SEND ENQUIRY
+========================================================= */
+
+function sendEnquiry(){
+
+    const name =
+        document
+        .getElementById("customerName")
+        .value.trim();
+
+
+    const phone =
+        document
+        .getElementById("customerPhone")
+        .value.trim();
+
+
+    const email =
+        document
+        .getElementById("customerEmail")
+        .value.trim();
+
+
+    const location =
+        document
+        .getElementById("customerLocation")
+        .value.trim();
+
+
+    const products =
+        document
+        .getElementById("selectedProducts")
+        .value.trim();
+
+
+    const message =
+        document
+        .getElementById("customerMessage")
+        .value.trim();
+
+
+    if(!name){
+
+        alert("Please enter your name.");
+
+        return;
+
+    }
+
+
+    if(!phone){
+
+        alert("Please enter your mobile number.");
+
+        return;
+
+    }
+
+
+    const whatsappMessage =
+
+`Hello ZynGen Enterprises,
+
+I would like to make an enquiry for Agri & Natural Products.
+
+Customer Details
+-------------------------
+Name: ${name}
+Mobile: ${phone}
+Email: ${email || "Not provided"}
+Location: ${location || "Not provided"}
+
+Products Required
+-------------------------
+${products || "Product enquiry"}
+
+Additional Requirement
+-------------------------
+${message || "No additional requirement"}
+
+Please share the product availability and further details.
+
+Thank you.`;
+
+
+    const whatsappURL =
+        "https://wa.me/919363404447?text=" +
+        encodeURIComponent(whatsappMessage);
+
+
+    window.open(
+        whatsappURL,
+        "_blank"
+    );
+
+}
+
+
+/* =========================================================
+   INITIALIZE
+========================================================= */
+
+updateCart();
+
+</script>
+
+
+
+
+<!-- =========================================================
+     ZYNGEN CHATBOT
+========================================================= -->
+<button class="zyngen-chat-button" id="zyngenChatButton" onclick="toggleZynGenChat()" aria-label="Open ZynGen Chatbot"><span class="chat-icon">💬</span><span class="chat-close">×</span></button>
+<div class="zyngen-chatbox" id="zyngenChatbox">
+  <div class="zyngen-chat-header">
+    <img src="logo.png" alt="ZynGen" class="chatbot-logo">
+    <div class="chatbot-header-content"><strong>ZynGen Assistant</strong><span><i class="chatbot-online-dot"></i> Online · Ready to help</span></div>
+  </div>
+  <div class="zyngen-chat-messages" id="zyngenChatMessages">
+    <div class="chat-message bot"><div class="chat-bubble">👋 Hello! Welcome to <strong>ZynGen Enterprises</strong>.<br><br>I can help you find our Agri, Food &amp; Natural Products.</div></div>
+    <div class="chat-message bot"><div class="chat-bubble">What are you looking for?<div class="chat-quick-options">
+      <button class="chat-quick-btn" onclick="chatQuickReply('products')">🌿 View Products</button>
+      <button class="chat-quick-btn" onclick="chatQuickReply('oil')">🥥 Natural Oils</button>
+      <button class="chat-quick-btn" onclick="chatQuickReply('honey')">🍯 Honey</button>
+      <button class="chat-quick-btn" onclick="chatQuickReply('tea')">🍵 Tea Products</button>
+      <button class="chat-quick-btn" onclick="chatQuickReply('food')">🌾 Food Products</button>
+      <button class="chat-quick-btn" onclick="chatQuickReply('enquiry')">📩 Make Enquiry</button>
+      <button class="chat-quick-btn" onclick="chatQuickReply('whatsapp')">💬 WhatsApp</button>
+    </div></div></div>
+    <div class="chat-message bot chat-typing" id="chatTyping"><div class="typing-bubble"><span></span><span></span><span></span></div></div>
+  </div>
+  <div class="zyngen-chat-input-area"><input type="text" id="zyngenChatInput" class="zyngen-chat-input" placeholder="Ask about our products..." autocomplete="off" onkeydown="if(event.key==='Enter') sendZynGenChat()"><button class="zyngen-chat-send" onclick="sendZynGenChat()" aria-label="Send">➤</button></div>
+</div>
+
+
+<script>
+function toggleZynGenChat(){document.getElementById('zyngenChatbox').classList.toggle('active');document.getElementById('zyngenChatButton').classList.toggle('active')}
+function scrollChatToBottom(){const m=document.getElementById('zyngenChatMessages');m.scrollTop=m.scrollHeight}
+function showChatTyping(){document.getElementById('chatTyping').classList.add('show');scrollChatToBottom()}
+function hideChatTyping(){document.getElementById('chatTyping').classList.remove('show')}
+function escapeChatHTML(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#039;')}
+function addUserMessage(message){const m=document.getElementById('zyngenChatMessages'),t=document.getElementById('chatTyping'),d=document.createElement('div');d.className='chat-message user';d.innerHTML='<div class="chat-bubble">'+escapeChatHTML(message)+'</div>';m.insertBefore(d,t);scrollChatToBottom()}
+function addBotMessage(message,buttons=[]){const m=document.getElementById('zyngenChatMessages'),t=document.getElementById('chatTyping'),d=document.createElement('div');d.className='chat-message bot';let b='';if(buttons.length){b='<div class="chat-quick-options">';buttons.forEach(x=>{b+='<button class="chat-quick-btn" onclick="'+x.action+'">'+x.text+'</button>'});b+='</div>'}d.innerHTML='<div class="chat-bubble">'+message+b+'</div>';m.insertBefore(d,t);scrollChatToBottom()}
+function chatQuickReply(type){const labels={products:'Show me your products',oil:'What natural oils do you have?',honey:'Do you have honey?',tea:'What tea products do you have?',food:'What food products do you have?',enquiry:'I want to make an enquiry',whatsapp:'I want to talk on WhatsApp'};addUserMessage(labels[type]||type);processZynGenChat(type)}
+function processZynGenChat(type){showChatTyping();setTimeout(function(){hideChatTyping();switch(type){
+case 'products':addBotMessage('🌿 <strong>Our Products</strong><br><br>ZynGen currently offers:<br>🥥 Natural Oils<br>🍯 Honey Products<br>🌾 Food Products<br>🍵 Tea Products<br><br>You can explore the complete product range below.',[{text:'🌿 View Products',action:'goToProducts()'},{text:'📩 Make Enquiry',action:"chatQuickReply('enquiry')"}]);break;
+case 'oil':addBotMessage('🥥 <strong>Natural Oils</strong><br><br>Our current natural oil range includes:<br>• Coconut Oil<br>• Groundnut Oil<br>• Castor Oil<br>• Sesame Oil<br><br>Different pack sizes are available depending on the product.',[{text:'View Oil Products',action:"goToCategory('oil')"},{text:'Make Enquiry',action:"chatQuickReply('enquiry')"}]);break;
+case 'honey':addBotMessage('🍯 <strong>Honey Products</strong><br><br>ZynGen offers selected honey products with a focus on quality and natural sourcing.<br><br>Would you like to enquire about availability?',[{text:'🍯 View Honey',action:"goToCategory('honey')"},{text:'📩 Enquire Now',action:"chatQuickReply('enquiry')"}]);break;
+case 'tea':addBotMessage('🍵 <strong>Tea Products</strong><br><br>Our tea range includes:<br>• Regular Tea Powder<br>• Premium Tea Powder<br>• Signature Tea Powder<br><br>Wholesale and multiple pack sizes are available for selected products.',[{text:'🍵 View Tea',action:"goToCategory('tea')"},{text:'📩 Make Enquiry',action:"chatQuickReply('enquiry')"}]);break;
+case 'food':addBotMessage('🌾 <strong>Food Products</strong><br><br>ZynGen provides selected food and natural products focused on quality and everyday use.<br><br>Please explore the Food Products section for the current range.',[{text:'🌾 View Food',action:"goToCategory('food')"},{text:'📩 Make Enquiry',action:"chatQuickReply('enquiry')"}]);break;
+case 'enquiry':addBotMessage('📩 <strong>Product Enquiry</strong><br><br>You can send us your requirement directly.<br><br>Select your products and provide your details. Our team will get back to you with availability and further information.',[{text:'📩 Open Enquiry',action:'openChatEnquiry()'},{text:'💬 WhatsApp',action:'openZynGenWhatsApp()'}]);break;
+case 'whatsapp':openZynGenWhatsApp();break;
+}},550)}
+function sendZynGenChat(){const i=document.getElementById('zyngenChatInput'),msg=i.value.trim();if(!msg)return;addUserMessage(msg);i.value='';processNaturalChat(msg)}
+function processNaturalChat(message){const text=message.toLowerCase();showChatTyping();setTimeout(function(){hideChatTyping();if(/\b(product|products|catalog|catalogue|available)\b/.test(text)){addBotMessage('🌿 We offer Natural Oils, Honey, Food Products and Tea Products.<br><br>Would you like to explore the products?',[{text:'View Products',action:'goToProducts()'},{text:'Make Enquiry',action:"chatQuickReply('enquiry')"}]);return}if(/oil|coconut|groundnut|sesame|castor/.test(text)){chatQuickReply('oil');return}if(/honey/.test(text)){chatQuickReply('honey');return}if(/tea/.test(text)){chatQuickReply('tea');return}if(/food|sugar|brown sugar/.test(text)){chatQuickReply('food');return}if(/price|cost|rate/.test(text)){addBotMessage('Thank you for your interest.<br><br>We do not display product prices on the website.<br><br>Please send us an enquiry for current availability and pricing.',[{text:'📩 Make Enquiry',action:'openChatEnquiry()'},{text:'💬 WhatsApp',action:'openZynGenWhatsApp()'}]);return}if(/enquiry|inquiry|buy|order|purchase/.test(text)){chatQuickReply('enquiry');return}if(/whatsapp|contact|talk|call/.test(text)){addBotMessage('💬 You can contact the ZynGen team directly through WhatsApp.',[{text:'Open WhatsApp',action:'openZynGenWhatsApp()'}]);return}if(/hello|hi|hey/.test(text)){addBotMessage('👋 Hello!<br><br>Welcome to <strong>ZynGen Enterprises</strong>.<br><br>How can I help you today?',[{text:'🌿 View Products',action:"chatQuickReply('products')"},{text:'📩 Make Enquiry',action:"chatQuickReply('enquiry')"}]);return}addBotMessage("I'm here to help you with ZynGen's Agri, Food &amp; Natural Products.<br><br>You can ask me about:<br>🌿 Products<br>🥥 Natural Oils<br>🍯 Honey<br>🍵 Tea<br>🌾 Food Products<br>📩 Enquiries",[{text:'View Products',action:'goToProducts()'},{text:'Make Enquiry',action:"chatQuickReply('enquiry')"}]);},550)}
+function goToProducts(){const s=document.getElementById('products');if(s)s.scrollIntoView({behavior:'smooth',block:'start'})}
+function goToCategory(category){goToProducts();setTimeout(function(){const btn=document.querySelector('.category-btn[onclick*="'+category+'"]');if(btn)btn.click()},500)}
+function openChatEnquiry(){if(typeof openEnquiry==='function')openEnquiry();else openZynGenWhatsApp()}
+function openZynGenWhatsApp(){const message=`Hello ZynGen Enterprises,\n\nI would like to know more about your Agri & Natural Products.\n\nPlease share the available products, pack sizes and details.\n\nThank you.`;window.open('https://wa.me/919363404447?text='+encodeURIComponent(message),'_blank')}
+</script>
+</body>
+
+</html>
